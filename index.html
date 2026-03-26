@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniqueFitness</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #fdfaf6, #f1ebe3);
+    color: #2d2d2d;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #ffffffcc;
+}
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #2d2d2d;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #b57aff;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* LOGO CENTER */
+.hero-logo {
+    width: 260px;
+    max-width: 80%;
+    opacity: 0.95;
+    margin-bottom: 30px;
+    filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.08));
+    animation: fadeInUp 1.5s ease;
+}
+
+/* TEXT */
+.hero h1 {
+    font-family: 'Playfair Display';
+    font-size: 2.8rem;
+    margin: 10px 0;
+}
+.subtle {
+    color: #8c7a6b;
+    font-style: italic;
+}
+
+/* BUTTON */
+.btn {
+    background: #b57aff;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    animation: fadeInUp 1.2s ease;
+}
+.section h2 {
+    font-family: 'Playfair Display';
+}
+
+/* CARDS */
+.credentials {
+    display: grid;
+    gap: 15px;
+}
+.credential-item {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* CONTACT */
+.contact-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 400px;
+    margin: auto;
+    animation: fadeInUp 1.5s ease;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="intake.html">Intake</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+
+    <!-- CENTERED LOGO -->
+    <img src="logo.png" alt="UniqueFitness Logo" class="hero-logo">
+
+    <h1>Train Your Way</h1>
+    <p class="subtle">A personalized experience designed for your body and mind.</p>
+
+    <a class="btn" href="intake.html">Start Your Journey</a>
+
+</section>
+
+<section class="section">
+    <h2>Your Journey is Unique</h2>
+    <p>Custom training built around your goals.</p>
+</section>
+
+<section class="section">
+    <h2>Credentials</h2>
+    <div class="credentials">
+        <div class="credential-item">ISSA Certified Personal Trainer</div>
+        <div class="credential-item">B.S. in Psychology — VCU</div>
+        <div class="credential-item">15+ Years Experience</div>
+        <div class="credential-item">Pole Fitness Instructor</div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="contact-card">
+        <h2>Dominique Walker</h2>
+        <p>Independent Personal Trainer</p>
+        <p>Email: <a href="mailto:dwalkpt@gmail.com">dwalkpt@gmail.com</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 UniqueFitness</p>
+</footer>
+
+</body>
+</html>
